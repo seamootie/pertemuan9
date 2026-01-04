@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zootopia - tugas 9</title>
+
+  <!-- Bootstrap lokal -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background: #684329; 
+    }
+
+    .box {
+      border: 2px solid #f6e49a;
+      background: #84b263;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      transform: scale(1.03);
+      background: #faf5ef;
+    }
+
+    /* Header image */
+    .header-img {
+      height: 220px;
+      border-radius: 12px;
+      background: url("http://digitalspyuk.cdnds.net/17/26/1600x800/landscape-1498832078-the-zoo-iconic-image.jpg") center/cover;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .animal-img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 8px;
+    }
+
+    .animal-name {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #4d3b29;
+    }
+
+    .animal-desc {
+      color: #5c4a3a;
+      font-size: 0.9rem;
+    }
+
+    .info-box {
+      border: 2px solid #c7b199;
+      border-radius: 12px;
+      background: #fff;
+      padding: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container py-4">
+
+    <!-- HEADER -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="header-img">
+        </div>
+      </div>
+    </div>
+
+    <!-- GALERI GRID 9 -->
+    <div class="row g-3">
+
+      <!-- 1 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://media.istockphoto.com/id/1442126440/id/foto/bidikan-indah-singa-dan-singa-betina-yang-tampak-hebat-duduk-di-atas-kayu-di-kebun-binatang.jpg?s=170667a&w=0&k=20&c=hlNmsKzR3ruc15zOnvnRvG8uzttSLa5bcJXJo_w2qKs=" class="animal-img">
+          <p class="animal-name">Singa</p>
+          <p class="animal-desc">Dikenal sebagai raja hutan, kuat dan berwibawa.</p>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://www.balisafarimarinepark.com/wp-content/uploads/2023/03/mau3.jpeg" class="animal-img">
+          <p class="animal-name">Harimau</p>
+          <p class="animal-desc">Pemangsa cepat dengan garis tubuh khas.</p>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://2.bp.blogspot.com/-Wkcu9bUnjl8/UzVENxeiMVI/AAAAAAAAEG8/XACHGc5cBv0/s1600/gajah.jpg" class="animal-img">
+          <p class="animal-name">Gajah</p>
+          <p class="animal-desc">Hewan darat terbesar dengan belalai panjang.</p>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="http://photos.demandstudios.com/getty/article/190/192/153717005.jpg" class="animal-img">
+          <p class="animal-name">Zebra</p>
+          <p class="animal-desc">Memiliki pola garis hitam-putih unik.</p>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://www.greeners.co/wp-content/uploads/2020/12/Jerapah-1-min.jpg" class="animal-img">
+          <p class="animal-name">Jerapah</p>
+          <p class="animal-desc">Memiliki leher panjang dan anggun.</p>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://cdn.idntimes.com/content-images/community/2022/12/6787529463-d94e5a922f-k-b2720a2821122acb51a8610a271b3b44-7b77e620f2a10fad0a0a429e05756a40.jpg" class="animal-img">
+          <p class="animal-name">Monyet</p>
+          <p class="animal-desc">Lincah, cerdas, dan suka berinteraksi.</p>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://optimise2.assets-servd.host/steadfast-tern/production/emperor-penguin-courtship.jpg?w=1200&h=900&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1664794169&s=ebbafe0bcfada14e2d2d62ed3ca296c2" class="animal-img">
+          <p class="animal-name">Penguin</p>
+          <p class="animal-desc">Burung imut yang hidup di daerah dingin.</p>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://earth.org/wp-content/uploads/2022/08/jenna-Ckk4seRLZSQ-unsplash-scaled.jpg" class="animal-img">
+          <p class="animal-name"> Red Panda</p>
+          <p class="animal-desc">Mamalia kecil pemakan bambu dengan bulu coklat kemerahan</p>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="col-4">
+        <div class="box">
+          <img src="https://4.bp.blogspot.com/-_K_p1V2DpSg/UHzQs4NldVI/AAAAAAAAB3Q/gzo7eOo2Q_M/s1600/Flamingo3.jpg" class="animal-img">
+          <p class="animal-name">Flamingo</p>
+          <p class="animal-desc">Memiliki bulu merah muda yang mencolok.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-6">
+        <div class="info-box text-center">
+          <h5>Alamat</h5>
+          <p>Zootopia Nusantara</p>
+          <p>Jl. Taman Rimbawan No. 8, Kisaran, Sumatera Utara</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1020037.5640549185!2d97.90580404687503!3d2.952617099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3031845850c3abeb%3A0x562eb792fafe4e18!2sTaman%20Hewan%20Pematang%20Siantar!5e0!3m2!1sid!2sid!4v1763955499048!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="50%" height="150" style="border: 0; border-radius: 12px" allow></iframe>
+        </div>
+      </div>
+
+      <div class="col-6">
+        <div class="info-box text-center">
+          <h5>Kontak</h5>
+          <p>Email: ZootopiaNusantara@gmail.com</p>
+          <p>Nomor: 0822-2342-0098</p>
+          <p>Instagram: @ZootopiaNusantara</p>
+          <p>YouTube: ZooNusantara</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
